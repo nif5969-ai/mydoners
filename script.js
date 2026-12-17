@@ -49,7 +49,7 @@ const MENU_DATA = [
     id: "burger",
     name: "Burger",
     emoji: "🍔",
-    model: "models/burger.glb",
+    model: "burger.glb",
     items: [
       { name: "GamBurger", price: "28 000 so‘m" },
       { name: "DablBurger", price: "40 000 so‘m" },
