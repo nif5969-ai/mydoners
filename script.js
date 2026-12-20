@@ -2,7 +2,7 @@ const MENU_DATA = [
   {
     id: "pizza",
     name: "Pizza",
-    emoji: "🍕",
+    emoji: "pizza.jpg",
     model: "models/pizza.glb",
     items: [
       { name: "Peperoni Pizza", price: "70 000 / 85 000 so‘m" },
@@ -17,7 +17,7 @@ const MENU_DATA = [
   {
     id: "lavash",
     name: "Lavash",
-    emoji: "🌯",
+    emoji: "lavash.jpg",
     model: "models/lavash.glb",
     items: [
       { name: "Lavash", price: "Mol: 35 000 / Tovuq: 25 000 so‘m" },
@@ -31,7 +31,7 @@ const MENU_DATA = [
   {
     id: "hotdog",
     name: "Hotdog",
-    emoji: "🌭",
+    emoji: "hotdog.jpg",
     model: "models/hotdog.glb",
     items: [
       { name: "HotDog (Rizo)", price: "12 000 so‘m" },
@@ -48,7 +48,7 @@ const MENU_DATA = [
   {
     id: "burger",
     name: "Burger",
-    emoji: "🍔",
+    emoji: "burger.jpg",
     model: "burger.glb",
     items: [
       { name: "GamBurger", price: "28 000 so‘m" },
@@ -64,7 +64,7 @@ const MENU_DATA = [
   {
     id: "kfc",
     name: "KFC",
-    emoji: "🍗",
+    emoji: "kfc.jpg",
     model: "models/kfc.glb",
     items: [
       { name: "KFC achchiq (1 por.)", price: "35 000 so‘m" },
@@ -76,7 +76,7 @@ const MENU_DATA = [
   {
     id: "siz-uchun",
     name: "Siz uchun",
-    emoji: "🍟",
+    emoji: "sizuchun.jpg",
     model: "models/fri.glb",
     items: [
       { name: "Fri", price: "15 000 so‘m" },
@@ -92,7 +92,7 @@ const MENU_DATA = [
   {
     id: "ichimliklar",
     name: "Ichimliklar",
-    emoji: "☕",
+    emoji: "ichimliklar.jpg",
     model: "models/ichimlik.glb",
     items: [
       { name: "Qora choy 0,33L", price: "6 000 so‘m" },
@@ -114,7 +114,7 @@ const MENU_DATA = [
   {
     id: "kokteyl",
     name: "Kokteyl",
-    emoji: "🥤",
+    emoji: "kokteyl.jpg",
     model: "models/kokteyl.glb",
     items: [
       { name: "Kuyov kokteyl", price: "25 000 so‘m" },
@@ -124,7 +124,7 @@ const MENU_DATA = [
   {
     id: "moxito",
     name: "Moxito",
-    emoji: "🍹",
+    emoji: "moxito.jpg",
     model: "models/moxito.glb",
     items: [
       { name: "Ice tea", price: "15 000 so‘m" },
@@ -137,7 +137,7 @@ const MENU_DATA = [
   {
     id: "fresh",
     name: "Fresh",
-    emoji: "🍊",
+    emoji: "fresh.jpg",
     model: "models/fresh.glb",
     items: [
       { name: "Assorti fresh", price: "30 000 so‘m" },
