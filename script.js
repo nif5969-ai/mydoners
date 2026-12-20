@@ -179,7 +179,7 @@ function renderCategories() {
 }
 
 function openCategory(category) {
-  activeCategoryTitle.textContent = `${category.emoji} ${category.name}`;
+  activeCategoryTitle.textContent = ${category.emoji} ${category.name};
   itemsList.innerHTML = "";
 
   category.items.forEach((item) => {
