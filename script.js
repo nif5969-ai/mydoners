@@ -182,16 +182,14 @@ function openCategory(category) {
   activeCategoryTitle.textContent = ${category.emoji} ${category.name};
   itemsList.innerHTML = "";
 
-  category.items.forEach((item) => {
-    const row = document.createElement("div");
-    row.className = "item-card";
-    row.innerHTML = `
-      <div class="item-info">
-        <div class="item-name">${item.name}</div>
-        <div class="item-price">${item.price}</div>
-      </div>
-      <button type="button" class="view-btn">Ko‘rish</button>
-    `;
+  row.innerHTML = 
+  <div class="item-info">
+    <div class="item-name">${item.name}</div>
+    <div class="item-price">${item.price}</div>
+  </div>
+  <button type="button" class="view-btn">Ko‘rish</button>
+;
+      
     row.querySelector(".view-btn").addEventListener("click", () => {
       openARModal(item, category);
     });
