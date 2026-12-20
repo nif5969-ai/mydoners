@@ -172,7 +172,7 @@ function renderCategories() {
     card.innerHTML = `
       <div class="category-emoji">{img src='${cat.emoji}' alt='${cat.name}'}</div>
       <div class="category-name">${cat.name}</div>
-    `;
+    
     card.addEventListener("click", () => openCategory(cat));
     categoriesGrid.appendChild(card);
   });
